@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "name": "North Span",
+      "span_m": 420,
+      "height_m": 68,
+      "defects": 3,
+      "wind_kmh": 14,
+      "battery_min": 32
+    },
+    {
+      "name": "East Tower",
+      "span_m": 260,
+      "height_m": 95,
+      "defects": 6,
+      "wind_kmh": 22,
+      "battery_min": 28
+    },
+    {
+      "name": "South Approach",
+      "span_m": 180,
+      "height_m": 40,
+      "defects": 1,
+      "wind_kmh": 9,
+      "battery_min": 30
+    },
+    {
+      "name": "West Cable Stay",
+      "span_m": 510,
+      "height_m": 110,
+      "defects": 9,
+      "wind_kmh": 31,
+      "battery_min": 35
+    },
+    {
+      "name": "Old Viaduct",
+      "span_m": 150,
+      "height_m": 35,
+      "defects": 12,
+      "wind_kmh": 38,
+      "battery_min": 24
+    }
+  ]
+}
